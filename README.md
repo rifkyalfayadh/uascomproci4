@@ -1,6 +1,6 @@
-# 🛒 Sistem E-Commerce - Proyek UAS Compro
+# 🛒 Sistem E-Commerce - Proyek UAS Comproci4
 
-Sistem informasi e-commerce berbasis web yang dirancang untuk mengelola operasional penjualan produk fashion secara online. Sistem ini mencakup halaman katalog pelanggan (*Frontend*), keranjang belanja, manajemen transaksi terintegrasi payment gateway, hingga halaman administrator (*Backend*) untuk pengelolaan data.
+Sistem informasi e-commerce berbasis web yang dirancang untuk mengelola operasional penjualan produk komputer secara online. Sistem ini mencakup halaman katalog pelanggan (*Frontend*), keranjang belanja, manajemen transaksi terintegrasi payment gateway, hingga halaman administrator (*Backend*) untuk pengelolaan data.
 
 ---
 
