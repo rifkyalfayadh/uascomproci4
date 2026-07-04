@@ -1,0 +1,17 @@
+:root {
+  --brand: #2563eb;
+}
+
+body {
+  background: #fff;
+}
+
+.hero {
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(37, 99, 235, 0.10), transparent 60%),
+    radial-gradient(1000px 500px at 90% 20%, rgba(16, 185, 129, 0.10), transparent 55%);
+}
+
+.navbar .btn {
+  border-radius: 999px;
+}
+
