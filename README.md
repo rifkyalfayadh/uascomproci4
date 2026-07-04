@@ -8,7 +8,7 @@ Sistem informasi e-commerce berbasis web yang dirancang untuk mengelola operasio
 | Kategori | Detail Informasi |
 | :--- | :--- |
 | **Nama Mahasiswa** | Rifky Alfayadh |
-| **Mata Kuliah** | Pemrograman Web / Komputasi Proses (Compro) |
+| **Mata Kuliah** | Pemrograman Web / Ci4 |
 | **Tugas** | Ujian Akhir Semester (UAS) |
 | **Tautan Domain (Live)** | 🌐 [marinasi-dardah.my.id](https://marinasi-dardah.my.id) |
 
