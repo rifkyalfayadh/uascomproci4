@@ -1,79 +1,51 @@
-# CodeIgniter 4 Framework
+# 🛒 Sistem E-Commerce - Proyek UAS Compro
 
-## Company Profile (UTS) App
+Sistem informasi e-commerce berbasis web yang dirancang untuk mengelola operasional penjualan produk fashion secara online. Sistem ini mencakup halaman katalog pelanggan (*Frontend*), keranjang belanja, manajemen transaksi terintegrasi payment gateway, hingga halaman administrator (*Backend*) untuk pengelolaan data.
 
-Implements the PRD modules:
-- Frontend pages: Home (`/home`), About (`/about`), Services (`/services`), Gallery (`/gallery`), Contact (`/contact`).
-- Admin dashboard (AdminLTE): login/logout, dashboard summary, CRUD Layanan, CRUD Galeri, edit Profil Perusahaan, view/delete Pesan Kontak, CRUD User Admin.
+---
 
-### Quick Start
+## 👥 Identitas Mahasiswa
+| Kategori | Detail Informasi |
+| :--- | :--- |
+| **Nama Mahasiswa** | Rifky Alfayadh |
+| **Mata Kuliah** | Pemrograman Web / Komputasi Proses (Compro) |
+| **Tugas** | Ujian Akhir Semester (UAS) |
+| **Tautan Domain (Live)** | 🌐 [marinasi-dardah.my.id](https://marinasi-dardah.my.id) |
 
-1) Copy `env` to `.env` and set DB to `company_profile`.
-2) Create tables & sample data:
-   - `php spark migrate`
-   - `php spark db:seed CompanyProfileSeeder`
-   (Alternative: import `database/company_profile.sql` in phpMyAdmin)
-3) Run:
-   - `php spark serve`
-4) Admin login:
-   - `/login` with `admin` / `admin123`
+---
 
-## What is CodeIgniter?
+## 🛠️ Fitur Utama Sistem
 
-CodeIgniter is a PHP full-stack web framework that is light, fast, flexible and secure.
-More information can be found at the [official site](https://codeigniter.com).
+### 👤 1. Modul Pelanggan (Frontend)
+* **Katalog Produk:** Menampilkan galeri produk fashion aktif secara dinamis lengkap dengan kategori dan ketersediaan stok.
+* **Keranjang Belanja:** Sistem keranjang belanja yang interaktif untuk menambahkan item, memperbarui kuantitas (validasi stok otomatis), dan menghapus item.
+* **Direct Order:** Fitur pemesanan langsung dari beranda/katalog produk tanpa harus melalui keranjang terlebih dahulu.
+* **Manajemen Transaksi:** Form detail pemesanan (nama, email, alamat, telepon, catatan) dan visualisasi status pembayaran secara real-time.
+* **Midtrans Snap Integration:** Pembayaran otomatis terintegrasi menggunakan Midtrans Snap (mendukung QRIS, GoPay, E-Wallet, dan Virtual Account Transfer).
 
-This repository holds the distributable version of the framework.
-It has been built from the
-[development repository](https://github.com/codeigniter4/CodeIgniter4).
+### 🔐 2. Modul Administrator (Backend)
+* **Dual Login Authentication:** Login admin konvensional (username & password terenkripsi) serta integrasi login cepat sekali klik menggunakan **Google OAuth 2.0**.
+* **Dashboard Admin:** Panel informasi visual mengenai data statistik pesanan masuk dan produk.
+* **Manajemen Data (CRUD):** 
+  * CRUD Produk & Kategori
+  * CRUD Layanan & Jasa
+  * CRUD Galeri Foto
+  * CRUD User Admin
+* **Kelola Pesanan & Kontak:** Pelacakan pesanan masuk dari pelanggan dan data pesan kritik/saran dari halaman kontak.
 
-More information about the plans for version 4 can be found in [CodeIgniter 4](https://forum.codeigniter.com/forumdisplay.php?fid=28) on the forums.
+---
 
-You can read the [user guide](https://codeigniter.com/user_guide/)
-corresponding to the latest version of the framework.
+## 💻 Spesifikasi Teknologi
 
-## Important Change with index.php
+* **Backend Framework:** CodeIgniter 4.7.2 (PHP 8.2+)
+* **Database:** MySQL
+* **Admin Template:** AdminLTE 3 (Bootstrap 4)
+* **Payment Gateway:** Midtrans Snap API
+* **Third Party Auth:** Google API Client (OAuth 2.0)
+* **Hosting Platform:** Hostinger Cloud Hosting
 
-`index.php` is no longer in the root of the project! It has been moved inside the *public* folder,
-for better security and separation of components.
+---
 
-This means that you should configure your web server to "point" to your project's *public* folder, and
-not to the project root. A better practice would be to configure a virtual host to point there. A poor practice would be to point your web server to the project root and expect to enter *public/...*, as the rest of your logic and the
-framework are exposed.
 
-**Please** read the user guide for a better explanation of how CI4 works!
-
-## Repository Management
-
-We use GitHub issues, in our main repository, to track **BUGS** and to track approved **DEVELOPMENT** work packages.
-We use our [forum](http://forum.codeigniter.com) to provide SUPPORT and to discuss
-FEATURE REQUESTS.
-
-This repository is a "distribution" one, built by our release preparation script.
-Problems with it can be raised on our forum, or as issues in the main repository.
-
-## Contributing
-
-We welcome contributions from the community.
-
-Please read the [*Contributing to CodeIgniter*](https://github.com/codeigniter4/CodeIgniter4/blob/develop/CONTRIBUTING.md) section in the development repository.
-
-## Server Requirements
-
-PHP version 8.2 or higher is required, with the following extensions installed:
-
-- [intl](http://php.net/manual/en/intl.requirements.php)
-- [mbstring](http://php.net/manual/en/mbstring.installation.php)
-
-> [!WARNING]
-> - The end of life date for PHP 7.4 was November 28, 2022.
-> - The end of life date for PHP 8.0 was November 26, 2023.
-> - The end of life date for PHP 8.1 was December 31, 2025.
-> - If you are still using below PHP 8.2, you should upgrade immediately.
-> - The end of life date for PHP 8.2 will be December 31, 2026.
-
-Additionally, make sure that the following extensions are enabled in your PHP:
-
-- json (enabled by default - don't turn it off)
-- [mysqlnd](http://php.net/manual/en/mysqlnd.install.php) if you plan to use MySQL
-- [libcurl](http://php.net/manual/en/curl.requirements.php) if you plan to use the HTTP\CURLRequest library
+```
+Buka browser dan akses **`http://localhost:8080`**. Untuk masuk ke panel admin, akses **`http://localhost:8080/login`**.
