@@ -17,7 +17,7 @@ Sistem informasi e-commerce berbasis web yang dirancang untuk mengelola operasio
 ## 🛠️ Fitur Utama Sistem
 
 ### 👤 1. Modul Pelanggan (Frontend)
-* **Katalog Produk:** Menampilkan galeri produk fashion aktif secara dinamis lengkap dengan kategori dan ketersediaan stok.
+* **Katalog Produk:** Menampilkan galeri produk aktif secara dinamis lengkap dengan kategori dan ketersediaan stok.
 * **Keranjang Belanja:** Sistem keranjang belanja yang interaktif untuk menambahkan item, memperbarui kuantitas (validasi stok otomatis), dan menghapus item.
 * **Direct Order:** Fitur pemesanan langsung dari beranda/katalog produk tanpa harus melalui keranjang terlebih dahulu.
 * **Manajemen Transaksi:** Form detail pemesanan (nama, email, alamat, telepon, catatan) dan visualisasi status pembayaran secara real-time.
